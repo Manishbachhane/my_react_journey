@@ -1,0 +1,15 @@
+#content {
+  height: 55%;
+}
+
+#main {
+  height: 100%;
+  width: 65%;
+  float: left;
+}
+
+#sidebar {
+  height: 100%;
+  width: 35%;
+  float: right;
+}
